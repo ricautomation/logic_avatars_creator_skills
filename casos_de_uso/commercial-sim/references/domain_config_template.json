@@ -1,0 +1,122 @@
+{
+  "domain_name": "Mi Sector",
+  "domain_description": "Descripción del sector objetivo para la simulación comercial",
+
+  "display_vars": ["VAR_OPEN_AI", "VAR_ENTREPRENEURIAL", "VAR_DECISION_SPEED", "VAR_PRICE_SENS"],
+
+  "wtp_config": {
+    "min": 300,
+    "max": 1800
+  },
+
+  "ideal": {
+    "identity_constraints": {
+      "VAR_AGE": [30, 50],
+      "VAR_GENDER": ["man", "woman", "man", "woman"],
+      "VAR_NATIONALITY": ["Spanish", "Spanish", "Spanish"],
+      "VAR_EDUCATION_LEVEL": ["degree", "postgrad", "postgrad"],
+      "VAR_SES_CURRENT": [4.0, 5.5]
+    },
+    "personality_bounds": {
+      "VAR_O": [0.60, 0.85],
+      "VAR_C": [0.55, 0.80],
+      "VAR_E": [0.40, 0.70],
+      "VAR_A": [0.50, 0.75],
+      "VAR_N": [0.25, 0.50]
+    },
+    "affinity_targets": {
+      "VAR_OPEN_AI": {"target": 0.80, "weight": 1.5},
+      "VAR_ENTREPRENEURIAL": {"target": 0.75, "weight": 1.3},
+      "VAR_DECISION_SPEED": {"target": 0.70, "weight": 1.2},
+      "VAR_TIME_PRESSURE": {"target": 0.75, "weight": 1.0},
+      "VAR_DIGITAL_GAP": {"target": 0.30, "weight": 1.2},
+      "VAR_PRICE_SENS": {"target": 0.35, "weight": 1.0},
+      "VAR_TRUST_TOLERANCE": {"target": 0.75, "weight": 1.2},
+      "VAR_BURNOUT": {"target": 0.50, "weight": 0.8}
+    },
+    "value_weights_prior": {
+      "VAR_W_ACHIEV": 0.18,
+      "VAR_W_FREEDOM": 0.16,
+      "VAR_W_WEALTH": 0.14,
+      "VAR_W_CRTV": 0.12
+    },
+    "domain_identity": {
+      "VAR_SPECIALTY": ["general", "specialized", "technical"],
+      "VAR_FIRM_SIZE": ["solo", "small", "medium"],
+      "VAR_ROLE": ["owner", "manager", "employee"]
+    },
+    "domain_vars": {
+      "VAR_OPEN_AI": {"mu": 0.75, "sigma": 0.12},
+      "VAR_ENTREPRENEURIAL": {"mu": 0.70, "sigma": 0.12},
+      "VAR_TIME_PRESSURE": {"mu": 0.72, "sigma": 0.10},
+      "VAR_DECISION_SPEED": {"mu": 0.65, "sigma": 0.12},
+      "VAR_TRUST_TOLERANCE": {"mu": 0.70, "sigma": 0.12},
+      "VAR_PRICE_SENS": {"mu": 0.35, "sigma": 0.12},
+      "VAR_DIGITAL_GAP": {"mu": 0.30, "sigma": 0.12}
+    },
+    "pain_areas": [
+      {"var": "VAR_TIME_PRESSURE", "threshold": 0.60, "label": "falta_tiempo"},
+      {"var": "VAR_BURNOUT", "threshold": 0.55, "label": "burnout"},
+      {"var": "VAR_DIGITAL_GAP", "threshold": 0.55, "label": "brecha_digital"},
+      {"var": "VAR_PRICE_SENS", "threshold": 0.65, "label": "costes_elevados"}
+    ]
+  },
+
+  "border": {
+    "identity_constraints": {
+      "VAR_AGE": [48, 65],
+      "VAR_GENDER": ["man", "woman", "man"],
+      "VAR_NATIONALITY": ["Spanish", "Spanish"],
+      "VAR_EDUCATION_LEVEL": ["degree", "high_school"],
+      "VAR_SES_CURRENT": [3.0, 4.5]
+    },
+    "personality_bounds": {
+      "VAR_O": [0.30, 0.55],
+      "VAR_C": [0.40, 0.65],
+      "VAR_E": [0.30, 0.55],
+      "VAR_A": [0.40, 0.65],
+      "VAR_N": [0.40, 0.65]
+    },
+    "affinity_targets": {
+      "VAR_OPEN_AI": {"target": 0.25, "weight": 1.5},
+      "VAR_ENTREPRENEURIAL": {"target": 0.35, "weight": 1.3},
+      "VAR_DECISION_SPEED": {"target": 0.30, "weight": 1.2},
+      "VAR_TIME_PRESSURE": {"target": 0.85, "weight": 1.0},
+      "VAR_DIGITAL_GAP": {"target": 0.75, "weight": 1.2},
+      "VAR_PRICE_SENS": {"target": 0.72, "weight": 1.2},
+      "VAR_TRUST_TOLERANCE": {"target": 0.30, "weight": 1.0},
+      "VAR_BURNOUT": {"target": 0.45, "weight": 0.6}
+    },
+    "value_weights_prior": {
+      "VAR_W_TRADITION": 0.20,
+      "VAR_W_STABILITY": 0.18,
+      "VAR_W_SECUR": 0.16
+    },
+    "domain_identity": {
+      "VAR_SPECIALTY": ["general", "traditional"],
+      "VAR_FIRM_SIZE": ["medium", "large"],
+      "VAR_ROLE": ["employee", "senior"]
+    },
+    "domain_vars": {
+      "VAR_OPEN_AI": {"mu": 0.25, "sigma": 0.10},
+      "VAR_ENTREPRENEURIAL": {"mu": 0.35, "sigma": 0.10},
+      "VAR_TIME_PRESSURE": {"mu": 0.85, "sigma": 0.08},
+      "VAR_DECISION_SPEED": {"mu": 0.32, "sigma": 0.10},
+      "VAR_TRUST_TOLERANCE": {"mu": 0.32, "sigma": 0.10},
+      "VAR_PRICE_SENS": {"mu": 0.72, "sigma": 0.10},
+      "VAR_DIGITAL_GAP": {"mu": 0.75, "sigma": 0.10}
+    },
+    "pain_areas": [
+      {"var": "VAR_TIME_PRESSURE", "threshold": 0.70, "label": "falta_tiempo"},
+      {"var": "VAR_DIGITAL_GAP", "threshold": 0.60, "label": "brecha_digital"},
+      {"var": "VAR_PRICE_SENS", "threshold": 0.60, "label": "costes_elevados"}
+    ]
+  },
+
+  "gradient_vars": [
+    "VAR_OPEN_AI", "VAR_TIME_PRESSURE", "VAR_DIGITAL_GAP", "VAR_PRICE_SENS",
+    "VAR_DECISION_SPEED", "VAR_ENTREPRENEURIAL", "VAR_TRUST_TOLERANCE",
+    "VAR_O", "VAR_C", "VAR_E", "VAR_A", "VAR_N",
+    "VAR_BURNOUT", "VAR_GRIT"
+  ]
+}

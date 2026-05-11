@@ -1,0 +1,105 @@
+{
+  "pitches": {
+    "A": {
+      "name": "Time Saver",
+      "tagline": "Ahorra tiempo en tareas repetitivas",
+      "description": "Enfoque directo en el ahorro de tiempo administrativo",
+      "target_segment": "VAR_TIME_PRESSURE alto",
+      "script": "Hola {name}, te llamo porque trabajo con profesionales que recuperan 2-3 horas cada día solo en tareas repetitivas. ¿Te interesa explorar cómo reducir tu carga administrativa?",
+      "weights": {
+        "time_pressure": 0.50,
+        "burnout": 0.30,
+        "open_ai": 0.20
+      },
+      "conversion_modifier": {
+        "time_pressure": 0.3
+      },
+      "wtp_modifier": 1.0
+    },
+    "B": {
+      "name": "Creative Freedom",
+      "tagline": "Recupera tiempo para lo que importa",
+      "description": "Venta emocional: devolvemos el tiempo para crear",
+      "target_segment": "VAR_ENTREPRENEURIAL alto",
+      "script": "Hola {name}, ¿cuántas horas a la semana dedicas a tareas que no te aportan? Tengo un programa donde te enseño a crear automatizaciones para que recuperes tiempo para lo que realmente importa. ¿Hablamos?",
+      "weights": {
+        "entrepreneurial": 0.40,
+        "burnout": 0.30,
+        "open_ai": 0.15,
+        "price_sens": -0.15
+      },
+      "conversion_modifier": {
+        "entrepreneurial": 0.4
+      },
+      "wtp_modifier": 1.15
+    },
+    "C": {
+      "name": "Simple Stack",
+      "tagline": "Mínimo esfuerzo, máximo resultado",
+      "description": "Simplicidad: pocas herramientas, poco tiempo diario",
+      "target_segment": "VAR_OPEN_AI medio",
+      "script": "Hola {name}, tengo un sistema donde necesitas solo unos minutos al día para automatizar tu trabajo. Sin curva de aprendizaje compleja. ¿Quieres que te explique cómo funciona?",
+      "weights": {
+        "digital_gap": -0.35,
+        "time_pressure": 0.30,
+        "trust_tolerance": 0.20,
+        "open_ai": 0.15
+      },
+      "conversion_modifier": {
+        "digital_gap": -0.3
+      },
+      "wtp_modifier": 0.95
+    },
+    "D": {
+      "name": "Risk Free",
+      "tagline": "Sin riesgo, solo resultados",
+      "description": "Eliminación de riesgo: garantizamos resultados",
+      "target_segment": "VAR_PRICE_SENS alto",
+      "script": "Hola {name}, tengo una propuesta diferente: si en 4 semanas no ves resultados, no me pagas. Mi trabajo es demostrarte que funciona en tu caso real. ¿Qué te parece?",
+      "weights": {
+        "price_sens": 0.35,
+        "trust_tolerance": 0.30,
+        "decision_speed": 0.20,
+        "open_ai": 0.15
+      },
+      "conversion_modifier": {
+        "price_sens": 0.4
+      },
+      "wtp_modifier": 0.85
+    },
+    "E": {
+      "name": "Peer Proof",
+      "tagline": "Otros como tú ya lo hacen",
+      "description": "Social proof: otros ya lo han implementado con éxito",
+      "target_segment": "VAR_TRUST_TOLERANCE bajo",
+      "script": "Hola {name}, te llamo porque ya trabajo con otros profesionales del sector que han automatizado gran parte de su trabajo repetitivo. ¿Te interesa saber cómo lo hicieron?",
+      "weights": {
+        "trust_tolerance": 0.35,
+        "soc_anx": -0.25,
+        "open_ai": 0.20,
+        "entrepreneurial": 0.20
+      },
+      "conversion_modifier": {
+        "trust_tolerance": 0.3
+      },
+      "wtp_modifier": 1.05
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "description": "VAR_ENTREPRENEURIAL alto → Pitch B (Creative Freedom)",
+      "validated": false
+    },
+    {
+      "id": "H2",
+      "description": "Pitch A (Time Saver) universal pero no convierte, solo interesa",
+      "validated": false
+    },
+    {
+      "id": "H3",
+      "description": "VAR_DECISION_SPEED > 0.65 predice conversión en primer contacto",
+      "validated": false
+    }
+  ]
+}

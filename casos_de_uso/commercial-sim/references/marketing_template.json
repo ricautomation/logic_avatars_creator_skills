@@ -1,0 +1,124 @@
+{
+  "ads": {
+    "A1": {
+      "headline": "Recupera tiempo para lo que importa",
+      "subheadline": "Automatización sin código, sin complicaciones",
+      "cta": "Reserva tu llamada gratuita",
+      "visual_style": "minimalista",
+      "color_scheme": "profesional",
+      "pain_shown": "tiempo perdido",
+      "weights": {
+        "time_pressure": 0.40,
+        "burnout": 0.25,
+        "open_ai": 0.20,
+        "novelty": 0.15
+      }
+    },
+    "A2": {
+      "headline": "De horas a minutos",
+      "subheadline": "Profesionales como tú ya automatizaron su trabajo",
+      "cta": "Ver caso de estudio",
+      "visual_style": "social_proof",
+      "color_scheme": "profesional_azul",
+      "pain_shown": "ineficiencia",
+      "weights": {
+        "trust_tolerance": 0.30,
+        "time_pressure": 0.30,
+        "soc_anx": -0.20,
+        "open_ai": 0.20
+      }
+    },
+    "A3": {
+      "headline": "Tu hora de trabajo vale más",
+      "subheadline": "Deja de gastarla en tareas repetitivas",
+      "cta": "Calcula tu ahorro",
+      "visual_style": "calculadora",
+      "color_scheme": "impacto",
+      "pain_shown": "valor erosionado",
+      "weights": {
+        "price_sens": 0.35,
+        "entrepreneurial": 0.25,
+        "time_pressure": 0.25,
+        "open_ai": 0.15
+      }
+    },
+    "A4": {
+      "headline": "Mira cómo recuperó su tiempo",
+      "subheadline": "Demo real de automatización en 3 minutos",
+      "cta": "Reproducir video",
+      "visual_style": "testimonial",
+      "color_scheme": "social",
+      "pain_shown": "prueba social",
+      "weights": {
+        "soc_anx": -0.30,
+        "trust_tolerance": 0.25,
+        "open_ai": 0.25,
+        "novelty": 0.20
+      }
+    },
+    "A5": {
+      "headline": "3 herramientas, minutos al día",
+      "subheadline": "Automatiza tu trabajo repetitivo",
+      "cta": "Descarga guía gratuita",
+      "visual_style": "educativo",
+      "color_scheme": "innovacion",
+      "pain_shown": "complejidad",
+      "weights": {
+        "digital_gap": -0.35,
+        "creativity": 0.25,
+        "open_ai": 0.25,
+        "time_pressure": 0.15
+      }
+    }
+  },
+  "landings": {
+    "L1": {
+      "name": "Problema-Solución",
+      "structure": "problema_solucion",
+      "sections": ["hero", "problema", "solucion", "beneficios", "testimonios", "cta"],
+      "pricing_visible": false,
+      "weights": {
+        "open_ai": 0.30,
+        "time_pressure": 0.30,
+        "burnout": 0.20,
+        "trust_tolerance": 0.20
+      }
+    },
+    "L2": {
+      "name": "Social Proof",
+      "structure": "social_proof",
+      "sections": ["hero", "testimonios", "datos", "beneficios", "cta"],
+      "pricing_visible": false,
+      "weights": {
+        "trust_tolerance": 0.30,
+        "soc_anx": -0.25,
+        "entrepreneurial": 0.25,
+        "decision_speed": 0.20
+      }
+    },
+    "L3": {
+      "name": "Education First",
+      "structure": "educativa",
+      "sections": ["hero", "que_es", "como_funciona", "beneficios", "faq", "cta"],
+      "pricing_visible": false,
+      "weights": {
+        "digital_gap": -0.30,
+        "open_ai": 0.30,
+        "trust_tolerance": 0.20,
+        "lifesat": 0.20
+      }
+    },
+    "L4": {
+      "name": "Direct Response",
+      "structure": "direct_response",
+      "sections": ["hero_con_oferta", "beneficios", "garantia", "cta_directa"],
+      "pricing_visible": true,
+      "weights": {
+        "decision_speed": 0.30,
+        "price_sens": 0.25,
+        "entrepreneurial": 0.25,
+        "time_pressure": 0.20
+      }
+    }
+  }
+}

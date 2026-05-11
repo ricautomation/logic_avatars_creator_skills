@@ -1,0 +1,23 @@
+{
+  "skill_name": "commercial-sim",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Necesito validar mi estrategia comercial para un nuevo producto. Quiero saber qué mensaje funciona mejor con pequeños empresarios. ¿Cómo empiezo a configurar la simulación?",
+      "expected_output": "Guía paso a paso para definir dominio, variables clave y perfiles ideal/border",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Quiero simular 4 pitches diferentes para vender un servicio a autónomos. Mis variantes son: 'ahorro tiempo', 'menos errores', 'crece sin complejidad', y 'el 80% ya lo usa'. Ayúdame a configurar los archivos y ejecutar la simulación.",
+      "expected_output": "Configuración de pitches JSON + ejecución de simulate_pitches.py con resultados",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Hice una simulación comercial y el Pitch C ganó con 52%. Ahora necesito crear variantes de anuncios para redes sociales basados en ese insight. Dame el config de marketing y ejecuta la simulación.",
+      "expected_output": "Configuración de marketing JSON + ejecución de simulate_marketing.py con reporte HTML",
+      "files": []
+    }
+  ]
+}
